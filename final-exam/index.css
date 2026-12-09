@@ -9,11 +9,13 @@ body{
     font-family: sans-serif;
 }
 .header{
-    height: 50px;
+    height: 80px;
     width: 100%;
     display: flex;
     justify-content: space-around;
-    margin-top: 25px;
+    align-items: center;
+    background-color: white;
+    /* box-shadow: 0 2px 15px rgba(0, 0, 0, 1); */
     a{
         text-decoration: none;
     }
@@ -45,14 +47,14 @@ body{
 .background{
     width: 100%;
     height: 500px;
-    background-color: rgb(243, 255, 236);
+    background-color: rgb(237, 255, 244);
     display: flex;
 }
 .patver{
     padding-left: 350px;
     padding-top: 50px;
     line-height: 70px;
-    max-width: 450px;
+    
 }
 .tarm-berq{
     border: none;
@@ -74,7 +76,8 @@ body{
 .color3{
     color: grey;
 }
-.patverbtn{
+.patvirelbtn{
+    cursor: pointer;
     background-color: rgb(0, 128, 58);
     color: white;
     border: none;
